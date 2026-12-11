@@ -11,13 +11,13 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('authors', function (Blueprint $table) {
+        Schema::create('autores', function (Blueprint $table) {
             $table->id('identificador');
-            $table->string('name');
-            $table->string('last_name');
-            $table->string('nationality')->nullable();
-            $table->date('birth_date')->nullable();
-            $table->enum('state', ['active', 'inactive'])->default('active');
+            $table->string('nombre');
+            $table->string('apellido');
+            $table->string('nacionalidad')->nullable();
+            $table->date('fecha_nacimiento')->nullable();
+            $table->enum('estado', ['activo', 'inactivo'])->default('activo');
             $table->uuid('slug')->unique();
             $table->timestamps();
         });
@@ -28,6 +28,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('authors');
+        Schema::dropIfExists('autores');
     }
 };

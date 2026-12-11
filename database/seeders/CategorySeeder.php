@@ -14,6 +14,9 @@ class CategorySeeder extends Seeder
      */
     public function run(): void
     {
+        Category::factory()->count(50)->create();
+        
+        /*
         Category::create([
             "code" => "001",
             "name" => "Liquidos",
@@ -37,5 +40,6 @@ class CategorySeeder extends Seeder
             "status" => "activo",
             "slug" => Str::uuid()
         ]);
+        */
     }
 }

@@ -15,7 +15,6 @@ return new class extends Migration
             $table->id();
             $table->string("name");
             $table->foreignId("category_id")->constrained("categories");
-
             $table->integer("stock");
             $table->decimal("unit_price", 10, 2);
             $table->enum("state", ["active", "inactive"])->default("active");

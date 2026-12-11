@@ -18,7 +18,7 @@ return new class extends Migration
             $table->string('description')->nullable();
             $table->enum('status', ['activo', 'inactivo'])->default('activo');
             $table->uuid("slug")->unique();
-            $table->timestamps(); //TODO: create_at. update_at, delete_at
+            $table->timestamps();
         });
     }
 

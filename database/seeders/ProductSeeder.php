@@ -14,6 +14,9 @@ class ProductSeeder extends Seeder
      */
     public function run(): void
     {
+        Product::factory()->count(50)->create();
+
+        /*
         Product::create([
             "name" => "Agua Mineral 500ml",
             "category_id" => 1,
@@ -103,5 +106,6 @@ class ProductSeeder extends Seeder
             "state" => "inactive",
             "slug" => Str::uuid()
         ]);
+        */
     }
 }

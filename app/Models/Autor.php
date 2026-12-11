@@ -4,16 +4,17 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
-class Author extends Model
+class Autor extends Model
 {
+    protected $table = "autores";
     protected $primaryKey = "identificador";
 
     protected $fillable = [
-        "name",
-        "last_name",
-        "nationality",
-        "birth_date",
-        "state",
+        "nombre",
+        "apellido",
+        "nacionalidad",
+        "fecha_nacimiento",
+        "estado",
         "slug"
     ];
 }
